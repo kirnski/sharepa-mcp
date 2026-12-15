@@ -9,14 +9,22 @@ More than HTML hosting: a landing page with a sign-up form, a booking page for f
 sharepa is a hosted, remote MCP server. There is nothing to install or run. Add the server URL to your MCP client, sign in with your email, and ask your chat to publish.
 
 ```
-https://app.getsharepa.ch/mcp
+https://app.sharepa.ai/mcp
 ```
 
-- Website: https://getsharepa.ch
-- Setup guide: https://getsharepa.ch/en/guides/mcp-connector
-- Listed in the official MCP Registry as `ch.getsharepa/sharepa` (see [`server.json`](server.json))
+- Website: https://sharepa.ai
+- Setup guide: https://sharepa.ai/en/guides/mcp-connector
+- [Claude connectors directory](https://claude.ai/directory/sharepa)
+- Official MCP Registry: `ai.sharepa/sharepa` (see [`server.json`](server.json))
+- [Glama](https://glama.ai/mcp/connectors/ai.sharepa/sharepa) · [mcp.so](https://mcp.so/servers/sharepa)
 
 This repository contains the documentation and the registry metadata for the connector. The server itself is operated by sharepa and is not open source.
+
+## Try it on Glama
+
+[![sharepa MCP connector](https://glama.ai/mcp/connectors/ai.sharepa/sharepa/badges/score.svg)](https://glama.ai/mcp/connectors/ai.sharepa/sharepa)
+
+On the [Glama listing](https://glama.ai/mcp/connectors/ai.sharepa/sharepa) you can browse the tools, check the quality score and endpoint health, and test the server online with the [MCP Inspector](https://glama.ai/mcp/inspector).
 
 ## What it does
 
@@ -34,23 +42,23 @@ From the chat you can:
 
 ## Connect
 
-**Claude** (claude.ai, Claude Desktop): Settings › Connectors › Add custom connector, name `sharepa`, URL `https://app.getsharepa.ch/mcp`, then Connect.
+**Claude** (claude.ai, Claude Desktop): Settings › Connectors › Add custom connector, name `sharepa`, URL `https://app.sharepa.ai/mcp`, then Connect.
 
 **ChatGPT**: enable developer mode, then add a connector with the URL above.
 
 **Claude Code**:
 
 ```
-claude mcp add --transport http sharepa https://app.getsharepa.ch/mcp
+claude mcp add --transport http sharepa https://app.sharepa.ai/mcp
 ```
 
 **Cursor, VS Code, LM Studio and others**: add a remote server with streamable HTTP and the URL above.
 
-Step-by-step instructions with screenshots: https://getsharepa.ch/en/guides/mcp-connector
+Step-by-step instructions with screenshots: https://sharepa.ai/en/guides/mcp-connector
 
 ## Authentication
 
-OAuth 2.0 with dynamic client registration. Metadata at `https://app.getsharepa.ch/.well-known/oauth-authorization-server`. You sign in with a one-time code sent to your email; there is no password. Scopes are `pages:read` and `pages:write`, and you can grant read-only access on the consent screen.
+OAuth 2.0 with dynamic client registration. Metadata at `https://app.sharepa.ai/.well-known/oauth-authorization-server`. You sign in with a one-time code sent to your email; there is no password. Scopes are `pages:read` and `pages:write`, and you can grant read-only access on the consent screen.
 
 ## Tools
 
@@ -87,11 +95,11 @@ Name sharepa in the prompt; otherwise the chat may offer its own sharing instead
 - Visits are counted on the server without cookies, scripts or IP addresses.
 - Data is stored with Cloudflare in the EU. sharepa is run from Switzerland.
 
-Privacy policy: https://getsharepa.ch/en/datenschutz
+Privacy policy: https://sharepa.ai/en/datenschutz
 
 ## Plans
 
-Free: three pages with a sharepa address. One-time plan: more pages, several pages on one domain, webhooks for form entries and bookings (beta). Details: https://getsharepa.ch/en/einmal-plan
+Free: three pages with a sharepa address. One-time plan: more pages, several pages on one domain, webhooks for form entries and bookings (beta). Details: https://sharepa.ai/en/einmal-plan
 
 ## Support
 
